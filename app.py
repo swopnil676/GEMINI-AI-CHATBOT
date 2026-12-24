@@ -15,6 +15,12 @@ st.set_page_config(
 load_dotenv()
 
 API_KEY = os.getenv("GEMINI_API_KEY")
+if not API_KEY:
+    try:
+        API_KEY = st.secrets["GEMINI_API_KEY"]
+    except (KeyError, FileNotFoundError):
+        st.error("Gemini API key not configured!")
+        st.stop()
 MODEL_NAME = "gemini-3.6-flash"
 
 if not API_KEY:
