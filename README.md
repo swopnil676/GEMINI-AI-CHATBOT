@@ -8,11 +8,6 @@ An intelligent AI-powered chatbot built using **Python, Streamlit, and Google Ge
 
 <img width="1910" height="805" alt="image" src="https://github.com/user-attachments/assets/49be9eb2-cc73-43b6-9b08-4c6af741c339" />
 
-\<div align="center">
-&#x20; \<img src="assets/application-preview\.png" alt="Gemini AI Chatbot Application Preview" width="100%">
-&#x20; \<p>\<i>Gemini AI Chatbot – Modern Streamlit Interface\</i>\</p>
-\</div>
-
 ---
 
 ## 🚀 Live Application
