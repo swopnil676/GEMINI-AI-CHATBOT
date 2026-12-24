@@ -35,46 +35,77 @@ if "messages" not in st.session_state:
 # ---------------- CUSTOM CSS ----------------
 st.markdown("""
 <style>
-    .stApp {
-        background-color: #0f1117;
-        color: white;
-    }
 
-    [data-testid="stSidebar"] {
-        background-color: #171923;
-    }
+/* Main application background */
+.stApp {
+    background-color: #0f1117 !important;
+    color: #ffffff;
+}
 
-    .main-title {
-        font-size: 42px;
-        font-weight: bold;
-        text-align: center;
-        background: linear-gradient(90deg, #7c5cff, #00d4ff);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-    }
+/* Sidebar background */
+[data-testid="stSidebar"] {
+    background-color: #171923 !important;
+}
 
-    .subtitle {
-        text-align: center;
-        color: #a0a4b8;
-        margin-bottom: 25px;
-    }
+/* Main content background */
+[data-testid="stMain"] {
+    background-color: #0f1117 !important;
+}
 
-    [data-testid="stChatMessage"] {
-        background-color: #1b1e2b;
-        border: 1px solid #303344;
-        border-radius: 15px;
-        padding: 15px;
-    }
+/* Bottom chat input area */
+[data-testid="stBottom"] {
+    background-color: #0f1117 !important;
+}
 
-    .stButton > button {
-        width: 100%;
-        background-color: #7c5cff;
-        color: white;
-        border-radius: 10px;
-        border: none;
-    }
+/* Chat input */
+[data-testid="stChatInput"] {
+    background-color: #1b1e2b !important;
+    border: 1px solid #303344 !important;
+    border-radius: 15px !important;
+}
+
+/* Main heading */
+.main-title {
+    font-size: 42px;
+    font-weight: bold;
+    text-align: center;
+    background: linear-gradient(90deg, #7c5cff, #00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #a0a4b8;
+    margin-bottom: 25px;
+}
+
+/* Chat messages */
+[data-testid="stChatMessage"] {
+    background-color: #1b1e2b;
+    border: 1px solid #303344;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    background-color: #7c5cff;
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.stButton > button:hover {
+    background-color: #6245e0;
+    color: white;
+}
+
 </style>
 """, unsafe_allow_html=True)
+
 
 # ---------------- SIDEBAR ----------------
 with st.sidebar:
