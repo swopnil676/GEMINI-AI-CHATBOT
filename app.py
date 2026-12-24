@@ -21,7 +21,7 @@ if not API_KEY:
     except (KeyError, FileNotFoundError):
         st.error("Gemini API key not configured!")
         st.stop()
-MODEL_NAME = "gemini-3.6-flash"
+MODEL_NAME = "gemini-3.8-flash"
 
 if not API_KEY:
     st.error("❌ GEMINI_API_KEY not found in .env file")
